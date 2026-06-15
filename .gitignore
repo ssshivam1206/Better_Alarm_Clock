@@ -1,0 +1,5 @@
+alarms.json
+alarms_test_*.json
+__pycache__/
+*.pyc
+tmp*/
